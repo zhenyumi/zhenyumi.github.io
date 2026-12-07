@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /vault/
+
+Sitemap: https://zhenyumi.top/sitemap-index.xml

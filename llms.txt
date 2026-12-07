@@ -1,0 +1,29 @@
+﻿# 鹘横海
+> 希望能活的久一点
+
+## Key Pages
+- [主页](https://zhenyumi.top/)
+- [归档](https://zhenyumi.top/archive/)
+- [关于我](https://zhenyumi.top/about/)
+
+## Recent Posts
+- [Animal Perfusion Fixation for Mice](https://zhenyumi.top/posts/ad194525/): Protocol of Animal cardiac perfusion and fixation
+- [Fourier Transform and Power/Phase analysis](https://zhenyumi.top/posts/e62f727a/): Introduction to Fourier transform and its link to power analysis
+- [Column based DNA purification and Genotyping](https://zhenyumi.top/posts/8350c993/): The method of DNA purification and genotyping using Sangon Ki
+- [L10 Synaptic plasticity](https://zhenyumi.top/posts/ce78770f/): Synaptic plasticity, the mechanism, function, effect and in different animals.
+- [L9 Molecular signaling within neurons](https://zhenyumi.top/posts/3b6899f8/): The molecular systen inside of the cell
+- [L16 Antidiabetic Drugs](https://zhenyumi.top/posts/56abcc83/): Drugs for diabetes
+- [L15 Antimicrobial Drugs](https://zhenyumi.top/posts/168f52a5/): Drugs for microbials
+- [L14 Cancer Pharmacology](https://zhenyumi.top/posts/6c8073ce/): Therapy and drugs for cancer
+- [L13 Antiseizures And Drugs for Parkinson’s](https://zhenyumi.top/posts/bdf8ab92/): Antiseizures And Drugs for Parkinson’s disease
+- [L12 Anesthetics (General and local)](https://zhenyumi.top/posts/c0f88b48/): Opioid Analgesics & Antagonists Drugs of abuse and Addiction
+- [L8 Synaptic transmission](https://zhenyumi.top/posts/ad950dfa/): Synaptic transmission, neurotransmitters and so on.
+- [L7  Ion channels and transporters](https://zhenyumi.top/posts/8fe7dbb3/): Different ion channels and transporters
+- [L6 Electrical signals of nerve cells](https://zhenyumi.top/posts/dbc44989/): The electricity in nervous system
+- [L5 Repair and regeneration in the nervous system](https://zhenyumi.top/posts/823380e7/): Repair and regeneration in the nervous system
+- [L4 Modification of neural circuits as a result of experience](https://zhenyumi.top/posts/6a6958f/): modification of neural circuits
+- [L3 Construction of neural circuits](https://zhenyumi.top/posts/d1028187/): The neural circuits
+- [L2 Nervous System Development and Diseases](https://zhenyumi.top/posts/4e750a8/): The development of nervous system
+- [L11 Opioid Analgesics & Antagonists Drugs of abuse](https://zhenyumi.top/posts/541cb50c/): Opioid Analgesics & Antagonists Drugs of abuse and Addiction
+- [L10 Sedatives, Antipsychotic and antidepressants](https://zhenyumi.top/posts/999e54bc/): Sedatives, Antipsychotic and antidepressants, for mental diseases
+- [L9 Introduction to pharmacology of CSN drugs , sedatives and hypnotics](https://zhenyumi.top/posts/657d3ac8/): Drugs about nervous system
